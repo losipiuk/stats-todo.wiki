@@ -1,6 +1,6 @@
 **Statistics estimation for*:*
 
-* Table scan (TableScanNode)
+* [ ] Table scan (TableScanNode)
 * Projection (ProjectNode)
   * Skeleton for pluggin in calculators for scalar expressions
   * Stats for scalar expression
